@@ -5,6 +5,7 @@ MySQL6.0之后Driver名改为“com.mysql.cj.jdbc.Driver”，之前是“com.my
 　　a.mysql-connector-java-8.0.12.jar复制到D:\env\apache-tomcat-8.5.32\lib下<br />
 　　b.在环境变量中设定CATALINA_HOME为tomcat路径“D:\env\apache-tomcat-8.5.32”；<br />
 　　c.CLASSPATH中添加%CATALINA_HOME%\lib;<br />
+※若修改环境变量还不能连接数据库，则将驱动包（mysql-connector-java-6.0.2-bin.jar）放到jdk下的jre\lib\ext文件夹下（D:\programfiles\Java\jdk1.8.0_91\jre\lib\ext）试试。<br />
 url:<br />
 指定数据库连接ip和数据库名称<br />
 jdbc:mysql://127.0.0.1:3306/databaseName<br />
