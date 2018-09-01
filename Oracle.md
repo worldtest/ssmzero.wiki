@@ -3,11 +3,11 @@ Oracle下载:https://developer.oracle.com/databases <br />
 安装前如果是win10系统，要确认安装文件中cvu_prereq.xml文件里存在win10,否则手动添加；<br />
 安装前的安装信息最好保存；<br />
 参考：https://www.cnblogs.com/JourneyOfFlower/p/9077919.html <br />
-自带sql developer:
-D:\WINDOWS.X64_180000_db_home\sqldeveloper\sqldeveloper\bin
-用户名：system
-SID:orcl
-inthedark	system@//localhost:1521/orcl
+自带sql developer: <br />
+D:\WINDOWS.X64_180000_db_home\sqldeveloper\sqldeveloper\bin <br />
+用户名：system <br />
+SID:orcl <br />
+inthedark	system@//localhost:1521/orcl <br />
 安装后可以在cmd中用指令登录查看:<br />
 sqlplus<br />
 connect /as sysdba<br />
