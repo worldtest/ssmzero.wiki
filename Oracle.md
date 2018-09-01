@@ -65,3 +65,9 @@ SQL> <br />
 --------------------------------------------------------- <br />
 上述结果如果正确，表明数据库例程安装和启动正常。 <br />
 创建数据库：http://www.cnblogs.com/jxldjsn/p/8202545.html <br />
+sqlplus / as sysdba<br />
+CREATE SPFILE FROMPFILE;<br />
+STARTUP NOMOUNT<br />
+CREATE DATABASE Csong<br />
+USER SYS IDENTIFIEDBY sys<br />
+USER SYSTEMIDENTIFIED BY sys<br />
