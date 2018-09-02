@@ -65,9 +65,16 @@ SQL> <br />
 --------------------------------------------------------- <br />
 上述结果如果正确，表明数据库例程安装和启动正常。 <br />
 创建数据库：http://www.cnblogs.com/jxldjsn/p/8202545.html <br />
+创建表空间，用户名和权限：https://www.cnblogs.com/zhaojiedi1992/p/zhaojiedi_oracle_createuser.html <br />
 sqlplus / as sysdba<br />
-CREATE SPFILE FROMPFILE;<br />
-STARTUP NOMOUNT<br />
-CREATE DATABASE Csong<br />
-USER SYS IDENTIFIEDBY sys<br />
-USER SYSTEMIDENTIFIED BY sys<br />
+create tablespace D01;
+create user C##D01 identified by D01;<br />
+grant dba to C##D01;<br />
+<br />
+重新定义默认表空间的：<br />
+alter user username default tablespace userspace;<br />
+create user username identified by userpassword default tablespace userspace; <br />
+
+--删除db库(DCA工具)<br />
+输入sqlplus,然后提示输入用户名,直接输入user/password@database就可以了，然后出来sql>，就可以输入各种语句了<br />
+
