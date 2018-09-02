@@ -65,9 +65,22 @@ SQL> <br />
 --------------------------------------------------------- <br />
 上述结果如果正确，表明数据库例程安装和启动正常。 <br />
 创建数据库：http://www.cnblogs.com/jxldjsn/p/8202545.html <br />
+选择高级(pdb) <br />
 创建表空间，用户名和权限：https://www.cnblogs.com/zhaojiedi1992/p/zhaojiedi_oracle_createuser.html <br />
 sqlplus / as sysdba<br />
-create tablespace D01;
+启用oracle OMF功能要指定数据文件位置： <br />
+show parameter db_create_file_d; <br />
+ alter system set db_create_file_dest='D:\oracle\product\10.2.0\oradata\FJFZHB'; <br />
+show parameter db_create_file_d <br />
+※CDB类型数据库用户名前要加C## <br />
+创建用户而不用加c##：https://www.cnblogs.com/fzj16888/p/5538137.html<br />
+select con_id, dbid, guid, name , open_mode from v$pdbs;
+打开PDBORCL <br />
+alter pluggable database PDB open; <br />
+关闭PDB为： <br />
+alter pluggable database PDB close;  <br />
+ <br />
+create tablespace D01; <br />
 create user C##D01 identified by D01;<br />
 grant dba to C##D01;<br />
 <br />
